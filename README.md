@@ -2,6 +2,9 @@
 
 Estes são alguns dos meus apps android para celular: 
 <p>
+<img src="radim.gif" aling="center" width="150">
+<img src="umbra.gif" aling="center" width="150">
+<img src="rabisco.gif" aling="center" width="150">
 <img src="taskflow.gif" aling="center" width="150">
 <img src="aquario.gif" aling="center" width="150">
 <img src="thamiresolve.gif" aling="center" width="150">
@@ -14,9 +17,6 @@ Estes são alguns dos meus apps android para celular:
 <img src="receitas.gif" aling="center" width="150">
 <img src="curriculo.gif" aling="center" width="150">
 <img src="me-pergunte.gif" aling="center" width="150">
-<img src="radim.gif" aling="center" width="150">
-<img src="umbra.gif" aling="center" width="150">
-<img src="rabisco.gif" aling="center" width="150">
 <br>
  </p>
 
